@@ -425,8 +425,40 @@ body {
 }
 
 .quote {
-    font-size: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px 15px;
+    font-size: 32px;
     color: var(--color-two);
+}
+
+.quote__image {
+    display: block;
+    width: 140px;
+    height: auto;
+    object-fit: contain;
+    flex-shrink: 0;
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        transparent 0%,
+        black 12%,
+        black 85%,
+        transparent 100%
+    );
+
+    mask-image: linear-gradient(
+        to bottom,
+        transparent 0%,
+        black 12%,
+        black 85%,
+        transparent 100%
+    );
+}
+
+.quote blockquote {
+    margin: 0;
 }
 
 footer {
