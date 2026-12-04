@@ -201,7 +201,6 @@ body {
 }
 
 /* Skills */
-
 .skills {
     color: var(--color-one);
     font-size: 18px;
@@ -234,14 +233,11 @@ body {
     align-items: center;
     justify-content: center;
     gap: 12px;
-
     min-height: 125px;
     padding: 15px 10px;
-
     background: rgb(255 255 255 / 35%);
     border: 1px solid rgb(255 255 255 / 65%);
     border-radius: 15px;
-
     box-shadow: 0 4px 12px rgb(61 82 21 / 8%);
 
     transition:
@@ -431,22 +427,43 @@ body {
     font-size: var(--font-size-title);
 }
 
+/* Таблица */
 .ed__title {
     color: var(--color-one);
     font-size: var(--font-size-title);
 }
 
 .ed__table {
-    border-collapse: collapse;
-    width: 85%;
-    margin: 0 auto
+    width: 90%;
+    margin: 0 auto;
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 14px rgba(61, 82, 21, 0.18);
 }
 
 .ed__table th,
 .ed__table td {
-    border: 2px solid #3D5215;
-    padding: 7px;
+    padding: 12px;
     color: var(--color-one);
+    text-align: left;
+    border-bottom: 1px solid #DCE5D2;
+}
+
+.ed__table th {
+    background-color: #71834F;
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+.ed__table tbody tr:nth-child(even) {
+    background-color: #F1F5EB;
+}
+
+.ed__table tbody tr:last-child td {
+    border-bottom: none;
 }
 
 .ed__infinity-symbol {
@@ -469,6 +486,7 @@ body {
     height: auto;
     object-fit: contain;
     flex-shrink: 0;
+
     -webkit-mask-image: linear-gradient(to bottom,
             transparent 0%,
             black 12%,
