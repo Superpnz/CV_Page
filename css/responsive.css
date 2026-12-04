@@ -181,7 +181,7 @@
         --font-size-text: 16px;
     }
 
-    .image {
+    .slider__image {
         padding: 0 45px;
     }
 
@@ -395,7 +395,7 @@
         padding: 7px 8px;
     }
 
-    .image {
+    .slider__image {
         padding: 0 37px;
     }
 

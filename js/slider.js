@@ -15,7 +15,7 @@ if (slider && prevBtn && nextBtn && pagination) {
     let currentIndex = 0;
 
     const updatePagination = () => {
-        const dots = pagination.querySelectorAll(".pagination-dot");
+        const dots = pagination.querySelectorAll(".slider__pagination-dot");
 
         dots.forEach((dot, index) => {
             const isActive = index === currentIndex;
@@ -31,14 +31,14 @@ if (slider && prevBtn && nextBtn && pagination) {
     const setupSlides = () => {
         images.forEach((imageUrl, index) => {
             const img = document.createElement("img");
-            img.classList.add("image");
+            img.classList.add("slider__image");
             img.src = imageUrl;
             img.dataset.index = index;
             img.alt = `slide ${index + 1}`;
             slider.appendChild(img);
 
             const dot = document.createElement("button");
-            dot.classList.add("pagination-dot");
+            dot.classList.add("slider__pagination-dot");
             dot.dataset.index = index;
             dot.setAttribute(
                 "aria-label",
@@ -125,7 +125,7 @@ if (slider && prevBtn && nextBtn && pagination) {
     prevBtn.addEventListener("click", goToPrevSlide);
 
     pagination.addEventListener("click", (event) => {
-        const dot = event.target.closest(".pagination-dot");
+        const dot = event.target.closest(".slider__pagination-dot");
 
         if (!dot || isAnimating) return;
 

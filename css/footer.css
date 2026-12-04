@@ -1,8 +1,10 @@
+/* Footer */
 footer {
     padding: 5px 0;
     text-align: center;
 }
 
+/* Social links */
 .social-links {
     display: flex;
     justify-content: center;
@@ -23,12 +25,13 @@ footer {
     height: 60px;
 }
 
-
+/* Contacts */
 .contacts__title {
     color: var(--color-one);
     font-size: var(--font-size-title);
 }
 
+/* Кнопка "наверх" */
 .btn-up-arrow {
     position: fixed;
     bottom: 20px;
@@ -55,7 +58,7 @@ footer {
 }
 
 .btn-up-arrow:active {
-    transform: translateY(0px);
+    transform: translateY(0);
 }
 
 .btn-up-arrow img {

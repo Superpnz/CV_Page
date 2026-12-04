@@ -10,12 +10,14 @@
     --font-size-text: 19px;
 }
 
+/* Reset */
 *,
 *::before,
 *::after {
     box-sizing: border-box;
 }
 
+/* Базовые стили */
 body {
     background-color: var(--background);
     font-family: Georgia, 'Times New Roman', Times, serif;

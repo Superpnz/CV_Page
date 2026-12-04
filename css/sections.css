@@ -1,3 +1,4 @@
+/* Hobbies */
 .hobbies {
     color: var(--color-one);
 }
@@ -11,12 +12,13 @@
     font-size: var(--font-size-title);
 }
 
-/* Таблица */
+/* Education */
 .ed__title {
     color: var(--color-one);
     font-size: var(--font-size-title);
 }
 
+/* Таблица */
 .ed__table {
     width: 90%;
     margin: 0 auto;
@@ -54,6 +56,7 @@
     font-size: 28px;
 }
 
+/* Quote */
 .quote {
     display: flex;
     align-items: center;
@@ -82,15 +85,8 @@
             black 12%,
             black 85%,
             transparent 100%);
-}
 
-.quote blockquote {
-    margin: 0;
-}
-
-/* Анимация портрета начинается */
-/* Начальное состояние портрета */
-.quote__image {
+    /* Начальное состояние портрета */
     opacity: 0;
     transform: translateY(35px);
     transition:
@@ -98,6 +94,11 @@
         transform 3.5s ease;
 }
 
+.quote blockquote {
+    margin: 0;
+}
+
+/* Анимация портрета */
 /* Появление портрета */
 .quote.is-visible .quote__image {
     opacity: 1;
