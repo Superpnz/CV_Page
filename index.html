@@ -65,23 +65,112 @@
 
             <section class="skills" id="technologies">
                 <!--Мои навыки-->
-                <h3 data-ru="Технологии" data-en="Technologies">
-                </h3>
+                <h3 data-ru="Технологии" data-en="Technologies"></h3>
+                <div class="skills__category">
+                    <h4 class="skills__category-title" data-ru="Языки программирования и разметки"
+                        data-en="Programming and Markup Languages">
+                    </h4>
 
-                <details>
-                    <summary data-ru="Перечень технологий:" data-en="List of technologies:">
-                    </summary>
+                    <div class="skills__grid">
+                        <div class="skills__card">
+                            <img class="skills__icon" src="Assets/Icons/skills/HTML.webp" alt="HTML">
+                            <span class="skills__name">HTML</span>
+                        </div>
 
-                    <ol>
-                        <li>1.HTML</li>
-                        <li>2.CSS / SCSS</li>
-                        <li>3.JavaScript</li>
-                        <li>4.React</li>
-                        <li>5.TypeScript</li>
-                        <li>6.Git</li>
-                        <li>7.Vite</li>
-                    </ol>
-                </details>
+                        <div class="skills__card">
+                            <img class="skills__icon" src="Assets/Icons/skills/CSS.webp" alt="CSS">
+                            <span class="skills__name">CSS</span>
+                        </div>
+
+                        <div class="skills__card">
+                            <img class="skills__icon" src="Assets/Icons/skills/JS.webp" alt="JavaScript">
+                            <span class="skills__name">JavaScript</span>
+                        </div>
+
+                        <div class="skills__card">
+                            <img class="skills__icon" src="Assets/Icons/skills/TS.webp" alt="TypeScript">
+                            <span class="skills__name">TypeScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills__category">
+                    <h4 class="skills__category-title" data-ru="Библиотеки и фреймворки"
+                        data-en="Libraries and Frameworks">
+                    </h4>
+
+                    <div class="skills__grid">
+                        <div class="skills__card">
+                            <img class="skills__icon" src="Assets/Icons/skills/React.webp" alt="React">
+                            <span class="skills__name">React</span>
+                        </div>
+
+                        <div class="skills__card">
+                            <img class="skills__icon" src="Assets/Icons/skills/zustand.webp" alt="Zustand">
+                            <span class="skills__name">Zustand</span>
+                        </div>
+
+                        <div class="skills__card">
+                            <img class="skills__icon" src="Assets/Icons/skills/Next.js.webp" alt="Next.js">
+                            <span class="skills__name">Next.js</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills__category">
+                    <h4 class="skills__category-title" data-ru="Серверная разработка" data-en="Server-side Development">
+                    </h4>
+
+                    <div class="skills__grid">
+                        <div class="skills__card">
+                            <img class="skills__icon" src="Assets/Icons/skills/Node.js.webp" alt="Node.js">
+                            <span class="skills__name">Node.js</span>
+                        </div>
+
+                        <div class="skills__card">
+                            <img class="skills__icon" src="Assets/Icons/skills/GraphQL.webp" alt="GraphQL">
+                            <span class="skills__name">GraphQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills__category">
+                    <h4 class="skills__category-title" data-ru="Инструменты и среда разработки"
+                        data-en="Development Tools and Environment">
+                    </h4>
+
+                    <div class="skills__grid">
+                        <div class="skills__card">
+                            <img class="skills__icon" src="Assets/Icons/skills/Sass.webp" alt="SCSS">
+                            <span class="skills__name">SASS</span>
+                        </div>
+
+                        <div class="skills__card">
+                            <img class="skills__icon" src="Assets/Icons/skills/Tailwind.webp" alt="Tailwind CSS">
+                            <span class="skills__name">Tailwind CSS</span>
+                        </div>
+
+                        <div class="skills__card">
+                            <img class="skills__icon" src="Assets/Icons/skills/Git.webp" alt="Git">
+                            <span class="skills__name">Git</span>
+                        </div>
+
+                        <div class="skills__card">
+                            <img class="skills__icon" src="Assets/Icons/skills/Vite.webp" alt="Vite">
+                            <span class="skills__name">Vite</span>
+                        </div>
+
+                        <div class="skills__card">
+                            <img class="skills__icon" src="Assets/Icons/skills/npm.webp" alt="npm">
+                            <span class="skills__name">npm</span>
+                        </div>
+
+                        <div class="skills__card">
+                            <img class="skills__icon" src="Assets/Icons/skills/Vercel.webp" alt="Vercel">
+                            <span class="skills__name">Vercel</span>
+                        </div>
+                    </div>
+                </div>
             </section>
 
             <hr class="separator">
@@ -104,10 +193,11 @@
 
             <section class="gallery" id="gallery">
                 <!--Мои сертификат -->
-                <h4 data-ru="Сертификаты" data-en="Certificate"></h4>
+                <h3 data-ru="Сертификаты" data-en="Certificate"></h3>
                 <div class="slider__container">
                     <div class="slider__track" data-slider></div>
-                    <button class="slider__button slider__button--prev" data-btn-prev aria-label="Предыдущий сертификат">
+                    <button class="slider__button slider__button--prev" data-btn-prev
+                        aria-label="Предыдущий сертификат">
                         <i data-lucide="chevron-left"></i>
                     </button>
                     <button class="slider__button slider__button--next" data-btn-next aria-label="Следующий сертификат">

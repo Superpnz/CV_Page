@@ -220,6 +220,22 @@
         width: 22px;
         height: 22px;
     }
+
+    /* Карточки технологий */
+    .skills__grid {
+        grid-template-columns: repeat(auto-fit, minmax(95px, 1fr));
+        gap: 10px;
+    }
+
+    .skills__card {
+        min-height: 110px;
+        padding: 12px 8px;
+    }
+
+    .skills__icon {
+        width: 42px;
+        height: 42px;
+    }
 }
 
 /* Очень маленькие экраны: шапка и слайдер */
@@ -285,5 +301,21 @@
     .ed__table th,
     .ed__table td {
         padding: 2px;
+    }
+}
+
+/* Эффекты карточек технологий */
+@media (hover: hover) {
+    .skills__card:hover {
+        transform: translateY(-5px);
+        background: rgb(255 255 255 / 65%);
+        box-shadow: 0 9px 20px rgb(61 82 21 / 15%);
+    }
+}
+
+/* Уменьшение анимации */
+@media (prefers-reduced-motion: reduce) {
+    .skills__card {
+        transition: none;
     }
 }

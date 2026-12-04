@@ -196,14 +196,62 @@ body {
     font-size: 25px;
 }
 
+/* Skills */
+
 .skills {
     color: var(--color-one);
     font-size: 18px;
 }
 
-.skills ol {
-    list-style: none;
-    padding-left: 0.5em;
+.skills__category {
+    margin-top: 25px;
+}
+
+.skills__category-title {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+    font-weight: 600;
+}
+
+.skills__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 15px;
+    padding: 0 35px;
+}
+
+.skills__card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    min-height: 125px;
+    padding: 15px 10px;
+
+    background: rgb(255 255 255 / 35%);
+    border: 1px solid rgb(255 255 255 / 65%);
+    border-radius: 15px;
+
+    box-shadow: 0 4px 12px rgb(61 82 21 / 8%);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        background-color 0.25s ease;
+}
+
+.skills__icon {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.skills__name {
+    font-size: 0.9em;
+    font-weight: 600;
+    text-align: center;
 }
 
 .project {
