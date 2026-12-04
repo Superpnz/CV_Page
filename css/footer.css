@@ -1,0 +1,71 @@
+footer {
+    padding: 5px 0;
+    text-align: center;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 15px;
+    padding: 5px 0;
+}
+
+.icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.icon-svg {
+    width: 60px;
+    height: 60px;
+}
+
+
+.contacts__title {
+    color: var(--color-one);
+    font-size: var(--font-size-title);
+}
+
+.btn-up-arrow {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: none;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    padding: 0;
+    width: 52px;
+    height: 52px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    /* Скрываем по умолчанию */
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s, transform 0.2s ease;
+    z-index: 1000;
+}
+
+.btn-up-arrow:hover {
+    transform: translateY(-4px);
+}
+
+.btn-up-arrow:active {
+    transform: translateY(0px);
+}
+
+.btn-up-arrow img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Класс, который делает кнопку видимой */
+.btn-up-arrow.show {
+    opacity: 1;
+    visibility: visible;
+}

@@ -1,0 +1,117 @@
+.gallery {
+    font-size: 18px;
+    color: var(--color-one);
+}
+
+.gallery img {
+    max-width: 100%;
+    height: auto;
+}
+
+.gallery__title {
+    font-size: var(--font-size-title);
+}
+
+.slider__container {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    aspect-ratio: 8 / 5;
+    height: auto;
+    margin: 0 auto;
+    overflow: hidden;
+    background-image: var(--background-color);
+}
+
+
+.slider__track {
+    height: 100%;
+    width: 100%;
+    display: flex;
+}
+
+.image {
+    min-width: 100%;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 0 70px;
+}
+
+/* Общие стили кнопок слайдера */
+.slider__button {
+    position: absolute;
+    top: 50%;
+    translate: 0 -50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 59px;
+    height: 59px;
+    padding: 0;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    background-color: var(--color-two);
+    color: var(--background);
+    z-index: 10;
+    cursor: pointer;
+    box-shadow: 0 5px 20px rgba(91, 12, 71, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Левая кнопка */
+.slider__button--prev {
+    left: 10px;
+}
+
+/* Правая кнопка */
+.slider__button--next {
+    right: 10px;
+}
+
+/* Наведение */
+.slider__button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 7px 24px rgba(91, 12, 71, 0.45);
+}
+
+/* Нажатие */
+.slider__button:active {
+    transform: scale(0.95);
+}
+
+/* Значки стрелок */
+.slider__button svg {
+    width: 34px;
+    height: 34px;
+    stroke-width: 2.5;
+}
+
+.slider__pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    width: 100%;
+    padding: 18px 10px;
+}
+
+.pagination-dot {
+    flex: 0 0 9px;
+    width: 9px;
+    height: 9px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background-color: rgba(91, 12, 71, 0.35);
+    cursor: pointer;
+    transition:
+        background-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.pagination-dot.active {
+    background-color: var(--color-two);
+    transform: scale(1.4);
+}

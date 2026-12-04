@@ -1,0 +1,125 @@
+.intro__avatar {
+    padding-top: 20px;
+    height: auto;
+    width: 300px;
+    max-width: 100%;
+}
+
+.intro {
+    text-align: center;
+}
+
+.intro__title {
+    color: var(--color-one);
+    font-size: 30px;
+}
+
+.intro__subtitle {
+    color: var(--color-two);
+    font-size: 25px;
+}
+
+/* Skills */
+.skills {
+    color: var(--color-one);
+    font-size: 18px;
+}
+
+.skills__title {
+    font-size: var(--font-size-title);
+}
+
+.skills__category {
+    margin-top: 25px;
+}
+
+.skills__category-title {
+    font-size: var(--font-size-subtitle);
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.skills__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 15px;
+    padding: 0 35px;
+}
+
+.skills__card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 125px;
+    padding: 15px 10px;
+    background: rgb(255 255 255 / 35%);
+    border: 1px solid rgb(255 255 255 / 65%);
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgb(61 82 21 / 8%);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        background-color 0.25s ease;
+}
+
+.skills__icon {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.skills__name {
+    font-size: 0.9em;
+    font-weight: 600;
+    text-align: center;
+}
+
+.project {
+    color: var(--color-one);
+}
+
+.project__title {
+    font-size: var(--font-size-title);
+}
+
+.main-content {
+    width: calc(100% - 40px);
+    border: 4px solid #3D5215;
+    border-radius: 20px;
+    text-align: center;
+    margin: 0 20px;
+}
+
+.article {
+    color: var(--color-two);
+}
+
+.article__title {
+    font-size: var(--font-size-title);
+}
+
+.article__text {
+    font-size: var(--font-size-text);
+    padding: 0 35px;
+    line-height: 1.3;
+}
+
+.separator {
+    width: 80%;
+    height: 6px;
+    margin: 20px auto;
+    border-radius: 4px;
+    background-color: var(--color-two);
+}
+
+section#technologies,
+section#project,
+section#about,
+section#gallery,
+section#hobbies,
+section#contacts {
+    scroll-margin-top: 50px;
+}

@@ -1,0 +1,24 @@
+:root {
+    /* Цвета */
+    --color-one: #3D5215;
+    --color-two: #5B0C47;
+    --background: #D7F3EC;
+
+    /* Размеры заголовков */
+    --font-size-title: 24px;
+    --font-size-subtitle: 20px;
+    --font-size-text: 19px;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--background);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+}
