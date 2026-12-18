@@ -16,6 +16,13 @@ function setLang(lang) {
         el.textContent = el.dataset[lang];
     });
 
+    document.querySelectorAll("[data-label-ru]").forEach((el) => {
+        el.setAttribute(
+            "aria-label",
+            lang === "ru" ? el.dataset.labelRu : el.dataset.labelEn,
+        );
+    });
+
     document.querySelectorAll(".lang-switch button").forEach((btn) => {
         btn.classList.toggle("active", btn.textContent === lang.toUpperCase());
     });
