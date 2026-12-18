@@ -4,6 +4,8 @@ function setLang(lang) {
         return;
     }
 
+    document.documentElement.lang = lang;
+
     try {
         localStorage.setItem("lang", lang);
     } catch (error) {
