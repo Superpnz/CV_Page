@@ -14,6 +14,7 @@ updateIcons();
 if (menuToggle && headerNav) {
     const closeMenu = () => {
         headerNav.classList.remove("open");
+        headerNav.inert = true;
 
         menuToggle.setAttribute("aria-expanded", "false");
         menuToggle.setAttribute("aria-label", "Открыть меню");
@@ -31,6 +32,7 @@ if (menuToggle && headerNav) {
 
     menuToggle.addEventListener("click", () => {
         const isOpen = headerNav.classList.toggle("open");
+        headerNav.inert = !isOpen;
 
         menuToggle.setAttribute("aria-expanded", isOpen);
         menuToggle.setAttribute(

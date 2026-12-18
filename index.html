@@ -41,8 +41,14 @@
                 <img src="Assets/anik-cv.png" alt=" Логотип Anik CV">
             </a>
 
+            <!-- Кнопка бургер-меню -->
+            <button class="site-header__menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false"
+                aria-controls="header-nav">
+                <i data-lucide="menu"></i>
+            </button>
+
             <!-- Навигация -->
-            <nav class="site-header__nav" id="header-nav">
+            <nav class="site-header__nav" id="header-nav" inert>
                 <a href="#home" data-ru="Главная" data-en="Home"></a>
                 <a href="#technologies" data-ru="Технологии" data-en="Technologies"></a>
                 <a href="#projects" data-ru="Проекты" data-en="Projects"></a>
@@ -57,12 +63,6 @@
                 <button onclick="setLang('ru')" type="button">RU</button>
                 <button onclick="setLang('en')" type="button">EN</button>
             </div>
-
-            <!-- Кнопка бургер-меню -->
-            <button class="site-header__menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false"
-                aria-controls="header-nav">
-                <i data-lucide="menu"></i>
-            </button>
 
         </div>
     </header>
