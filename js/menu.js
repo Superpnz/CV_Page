@@ -22,13 +22,20 @@ if (menuToggle && headerNav) {
         updateIcons();
     };
 
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && headerNav.classList.contains("open")) {
+            closeMenu();
+            menuToggle.focus();
+        }
+    });
+
     menuToggle.addEventListener("click", () => {
         const isOpen = headerNav.classList.toggle("open");
 
         menuToggle.setAttribute("aria-expanded", isOpen);
         menuToggle.setAttribute(
             "aria-label",
-            isOpen ? "Закрыть меню" : "Открыть меню"
+            isOpen ? "Закрыть меню" : "Открыть меню",
         );
 
         menuToggle.innerHTML = isOpen
@@ -40,5 +47,13 @@ if (menuToggle && headerNav) {
 
     headerNav.querySelectorAll("a").forEach((link) => {
         link.addEventListener("click", closeMenu);
+    });
+
+    const mobileMediaQuery = window.matchMedia("(max-width: 650px)");
+
+    mobileMediaQuery.addEventListener("change", (event) => {
+        if (!event.matches) {
+            closeMenu();
+        }
     });
 }
