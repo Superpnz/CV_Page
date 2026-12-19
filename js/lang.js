@@ -23,6 +23,8 @@ function setLang(lang) {
         );
     });
 
+    window.updateSliderLanguage?.(lang);
+
     document.querySelectorAll(".lang-switch button").forEach((btn) => {
         btn.classList.toggle("active", btn.textContent === lang.toUpperCase());
     });
