@@ -438,7 +438,9 @@
 
 /* Уменьшение анимации */
 @media (prefers-reduced-motion: reduce) {
-    .skills__card {
+    .skills__card,
+    .slider__button,
+    .slider__pagination-dot {
         transition: none;
     }
 }

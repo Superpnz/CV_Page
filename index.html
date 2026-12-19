@@ -217,13 +217,19 @@
             <section class="gallery" id="gallery">
                 <!--Мои сертификат -->
                 <h3 data-ru="Сертификаты" data-en="Certificate" class="gallery__title">Сертификаты</h3>
-                <div class="slider__container">
+                <div 
+                    class="slider__container" 
+                    role="region" 
+                    aria-roledescription="carousel"
+                    aria-label="Галерея сертификатов"
+                >
                     <div class="slider__track" data-slider></div>
-                    <button class="slider__button slider__button--prev" data-btn-prev
+                    <button class="slider__button slider__button--prev" type="button" data-btn-prev
                         aria-label="Предыдущий сертификат">
                         <i data-lucide="chevron-left"></i>
                     </button>
-                    <button class="slider__button slider__button--next" data-btn-next aria-label="Следующий сертификат">
+                    <button class="slider__button slider__button--next" type="button" data-btn-next
+                        aria-label="Следующий сертификат">
                         <i data-lucide="chevron-right"></i>
                     </button>
                 </div>
@@ -340,13 +346,8 @@
         </address>
     </footer>
 
-    <button 
-        class="btn-up-arrow" 
-        type="button" 
-        aria-label="Вернуться наверх" 
-        data-label-ru="Вернуться наверх"
-        data-label-en="Back to top"
-    >
+    <button class="btn-up-arrow" type="button" aria-label="Вернуться наверх" data-label-ru="Вернуться наверх"
+        data-label-en="Back to top">
         <img src="Assets/Icons/icon-up-arrow.svg" alt="">
     </button>
 </body>
